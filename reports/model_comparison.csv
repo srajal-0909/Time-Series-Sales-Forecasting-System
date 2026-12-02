@@ -1,0 +1,6 @@
+model,mae,rmse,mape_pct,r2
+Linear Regression,4045.22,5105.0,16.14,0.3477
+Random Forest,4321.17,5328.22,17.19,0.2895
+PyTorch LSTM,4343.41,5423.87,16.14,0.2637
+XGBoost,4598.01,5746.94,17.9,0.1734
+Seasonal Naive (Lag-7),5674.54,6838.3,22.26,-0.1704

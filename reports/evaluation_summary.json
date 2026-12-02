@@ -1,0 +1,45 @@
+{
+  "best_model": "Linear Regression",
+  "best_tabular_model": "Linear Regression",
+  "origin_date": "2022-01-01",
+  "train_val_days": 978,
+  "test_days": 90,
+  "forecast_horizon_days": 30,
+  "metrics": [
+    {
+      "model": "Seasonal Naive (Lag-7)",
+      "mae": 5674.54,
+      "rmse": 6838.3,
+      "mape_pct": 22.26,
+      "r2": -0.1704
+    },
+    {
+      "model": "Linear Regression",
+      "mae": 4045.22,
+      "rmse": 5105.0,
+      "mape_pct": 16.14,
+      "r2": 0.3477
+    },
+    {
+      "model": "Random Forest",
+      "mae": 4321.17,
+      "rmse": 5328.22,
+      "mape_pct": 17.19,
+      "r2": 0.2895
+    },
+    {
+      "model": "XGBoost",
+      "mae": 4598.01,
+      "rmse": 5746.94,
+      "mape_pct": 17.9,
+      "r2": 0.1734
+    },
+    {
+      "model": "PyTorch LSTM",
+      "mae": 4343.41,
+      "rmse": 5423.87,
+      "mape_pct": 16.14,
+      "r2": 0.2637
+    }
+  ]
+}
